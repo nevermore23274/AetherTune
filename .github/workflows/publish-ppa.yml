@@ -55,7 +55,7 @@ jobs:
           tar xzf "artifacts/AetherTune-${TAG}-linux-x86_64.tar.gz"
 
           FIRST=true
-          for SERIES in noble jammy; do
+          for SERIES in noble jammy resolute; do
             echo "=== Building for ${SERIES} ==="
             WORKDIR="/tmp/${SERIES}"
             mkdir -p "${WORKDIR}"
